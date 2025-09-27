@@ -1,0 +1,30 @@
+# %%writefile config/config-02.yml
+
+model: "MACE"
+num_channels: 128
+max_L: 2
+r_max: 4.0
+num_interactions: 2
+correlation: 3
+max_ell: 3
+name: "MACE-300epoch"
+model_dir: "D:/mace_github/mace/mace/cli/vj_output_mace/300_epoch"
+log_dir: "D:/mace_github/mace/mace/cli/vj_output_mace/300_epoch"
+checkpoints_dir: "D:/mace_github/mace/mace/cli/vj_output_mace/300_epoch"
+results_dir: "D:/mace_github/mace/mace/cli/vj_output_mace/300_epoch"
+train_file: "D:/mace_github/mace/mace/cli/data_vijay/solvent_xtb_70_train.extxyz"
+valid_fraction: 0.15
+valid_file: "D:/mace_github/mace/mace/cli/data_vijay/solvent_xtb_15_valid.extxyz"
+test_file: "D:/mace_github/mace/mace/cli/data_vijay/solvent_xtb_15_test.extxyz"
+energy_key: "energy_DFT"
+forces_key: "forces_DFT"
+device: "cpu"
+batch_size: 10
+max_num_epochs: 300
+start_stage_two: 200
+num_workers: 8
+swa: true
+seed: 123
+E0s:
+  28: -6.346220 # Ni
+  13: -2.115407 # Al
